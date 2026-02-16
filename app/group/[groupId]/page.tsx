@@ -232,10 +232,9 @@ export default function GroupPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter password"
-                  className="w-full px-4 py-2 border rounded-lg mb-4 focus:outline-none focus:ring-2"
-                  style={{
-                    focusRingColor: group.theme === 'boys' ? '#2563eb' : '#db2777',
-                  }}
+                  className={`w-full px-4 py-2 border rounded-lg mb-4 focus:outline-none focus:ring-2 ${
+                    group.theme === 'boys' ? 'focus:ring-blue-600' : 'focus:ring-pink-600'
+                  }`}
                 />
                 {loginError && (
                   <p className="text-red-600 text-sm mb-4">{loginError}</p>
